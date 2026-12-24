@@ -4,8 +4,6 @@ PostgreSQL is an advanced, open-source RDBMS known for robustness, extensibility
 
 Visit the following resources to learn more:
 
-- [@roadmap@Visit Dedicated PostgreSQL DBA Roadmap](https://roadmap.sh/postgresql-dba)
-- [@official@Official Website](https://www.postgresql.org/)
 - [@article@Learn PostgreSQL - Full Tutorial for Beginners](https://www.postgresqltutorial.com/)
-- [@video@PostgreSQL in 100 Seconds](https://www.youtube.com/watch?v=n2Fluyr3lbc)
-- [@video@Postgres tutorial for Beginners](https://www.youtube.com/watch?v=SpfIwlAYaKk)
+- [@course@Design Databases With PostgreSQL (paid)](https://www.codecademy.com/learn/paths/design-databases-with-postgresql)
+- [@video@How PostgreSQL Quietly Took Over](https://www.youtube.com/watch?v=0hD4K3Ab3Fc)
